@@ -32,9 +32,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['render-blocking', 'blocking-js', 'js-bloqueante'],
     phrases: {
       tecnico:
-        'Hay scripts que se ejecutan antes de pintar la pagina. El navegador frena el render hasta resolverlos. Difiere o carga async lo no critico y movelo fuera del head.',
-      cmo: 'La pagina tarda en aparecer. En ese hueco la gente rebota antes de ver tu marca. Cada decima de segundo de mas te cuesta visitas que ya tenias ganadas.',
-      cfo: 'Mas tiempo de carga es menos conversion sobre el mismo trafico pago y organico. Es ingreso que ya pagaste para atraer y se pierde en la puerta.',
+        'Hay scripts que se ejecutan antes de pintar la página. El navegador frena el render hasta resolverlos. Difiere o cargá async lo no crítico y movelo fuera del head.',
+      cmo: 'La página tarda en aparecer. En ese hueco la gente rebota antes de ver tu marca. Cada décima de segundo de más te cuesta visitas que ya tenías ganadas.',
+      cfo: 'Más tiempo de carga es menos conversión sobre el mismo tráfico pago y orgánico. Es ingreso que ya pagaste para atraer y se pierde en la puerta.',
     },
   },
   'slow-lcp': {
@@ -42,9 +42,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['lcp', 'largest-contentful-paint', 'core-web-vitals', 'cwv', 'slow-load'],
     phrases: {
       tecnico:
-        'El elemento principal tarda en pintarse por encima del umbral de Core Web Vitals. Optimiza imagen hero, prioriza el recurso critico y revisa el servidor.',
-      cmo: 'La primera impresion llega tarde. El usuario ya formo opinion (mala) antes de que cargue tu propuesta. La marca arranca el partido perdiendo.',
-      cfo: 'Google penaliza la experiencia y baja tu alcance organico. Menos visibilidad gratis significa que para vender lo mismo tenes que pagar mas en ads.',
+        'El elemento principal tarda en pintarse por encima del umbral de Core Web Vitals. Optimizá la imagen hero, priorizá el recurso crítico y revisá el servidor.',
+      cmo: 'La primera impresión llega tarde. El usuario ya formó opinión (mala) antes de que cargue tu propuesta. La marca arranca el partido perdiendo.',
+      cfo: 'Google penaliza la experiencia y baja tu alcance orgánico. Menos visibilidad gratis significa que para vender lo mismo tenés que pagar más en ads.',
     },
   },
   'missing-meta-description': {
@@ -52,9 +52,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['meta-description', 'no-meta-description', 'missing-description'],
     phrases: {
       tecnico:
-        'La pagina no declara meta description. El buscador arma el snippet solo, sin control editorial. Defini una description unica por URL.',
-      cmo: 'En el resultado de Google sale un texto armado por la maquina, no tu mensaje. Perdes el cartel mejor ubicado para convencer al que todavia no entro.',
-      cfo: 'Un snippet flojo baja el porcentaje de clicks sobre posiciones que ya ganaste. Es trafico calificado dejado sobre la mesa sin costo de recuperarlo.',
+        'La página no declara meta description. El buscador arma el snippet solo, sin control editorial. Definí una description única por URL.',
+      cmo: 'En el resultado de Google sale un texto armado por la máquina, no tu mensaje. Perdés el cartel mejor ubicado para convencer al que todavía no entró.',
+      cfo: 'Un snippet flojo baja el porcentaje de clicks sobre posiciones que ya ganaste. Es tráfico calificado dejado sobre la mesa sin costo de recuperarlo.',
     },
   },
   'missing-alt-text': {
@@ -62,8 +62,8 @@ export const RULES: Record<string, Rule> = {
     aliases: ['alt-text', 'missing-alt', 'no-alt', 'image-alt'],
     phrases: {
       tecnico:
-        'Hay imagenes sin atributo alt. Rompe accesibilidad y le quita contexto al indexador. Agrega alt descriptivo y vacio en las decorativas.',
-      cmo: 'Quien usa lector de pantalla no entiende tus imagenes y Google Imagenes no las muestra. Cerras la puerta a una audiencia y a un canal de descubrimiento.',
+        'Hay imágenes sin atributo alt. Rompe accesibilidad y le quita contexto al indexador. Agregá alt descriptivo y vacío en las decorativas.',
+      cmo: 'Quien usa lector de pantalla no entiende tus imágenes y Google Imágenes no las muestra. Cerrás la puerta a una audiencia y a un canal de descubrimiento.',
       cfo: 'Accesibilidad incompleta es riesgo legal en varios mercados y mercado perdido. Resolverlo es barato hoy y caro cuando llega como reclamo.',
     },
   },
@@ -72,9 +72,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['404', 'broken-link', 'dead-links', 'not-found'],
     phrases: {
       tecnico:
-        'Hay enlaces que devuelven 404. Desperdician presupuesto de rastreo y cortan la navegacion. Corrige el destino o pon un redirect 301.',
-      cmo: 'El usuario hace click esperando algo y choca contra una pared. Esa frustracion se la lleva puesta tu marca, no el enlace roto.',
-      cfo: 'Cada link roto en un camino de compra es una venta abortada a mitad de embudo. Es el costo de adquisicion ya gastado tirado a la basura.',
+        'Hay enlaces que devuelven 404. Desperdician presupuesto de rastreo y cortan la navegación. Corregí el destino o poné un redirect 301.',
+      cmo: 'El usuario hace click esperando algo y choca contra una pared. Esa frustración se la lleva puesta tu marca, no el enlace roto.',
+      cfo: 'Cada link roto en un camino de compra es una venta abortada a mitad de embudo. Es el costo de adquisición ya gastado tirado a la basura.',
     },
   },
   'no-https': {
@@ -82,9 +82,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['mixed-content', 'http', 'insecure', 'no-ssl', 'ssl'],
     phrases: {
       tecnico:
-        'La pagina sirve recursos por HTTP o no fuerza HTTPS. El navegador marca inseguro y bloquea contenido mixto. Migra todo a HTTPS y arregla referencias.',
-      cmo: 'El cartelito de "no seguro" aparece justo cuando pedis confianza. Nadie deja su mail ni su tarjeta en un sitio que el navegador desaconseja.',
-      cfo: 'Sin HTTPS no hay checkout confiable ni cumplimiento de pasarelas de pago. Es facturacion bloqueada por una configuracion que se arregla una vez.',
+        'La página sirve recursos por HTTP o no fuerza HTTPS. El navegador marca inseguro y bloquea contenido mixto. Migrá todo a HTTPS y arreglá referencias.',
+      cmo: 'El cartelito de "no seguro" aparece justo cuando pedís confianza. Nadie deja su mail ni su tarjeta en un sitio que el navegador desaconseja.',
+      cfo: 'Sin HTTPS no hay checkout confiable ni cumplimiento de pasarelas de pago. Es facturación bloqueada por una configuración que se arregla una vez.',
     },
   },
   'duplicate-content': {
@@ -92,9 +92,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['duplicate', 'duplicated-content', 'thin-duplicate'],
     phrases: {
       tecnico:
-        'Varias URLs sirven el mismo contenido sin canonical. El buscador reparte autoridad entre copias. Define canonical y consolida versiones.',
-      cmo: 'Tu propio contenido compite contra si mismo. Ninguna version gana fuerza, asi que tu mejor pagina nunca llega a donde deberia estar.',
-      cfo: 'Autoridad diluida es ranking mas bajo sobre keywords que mueven plata. Trabajas el doble para capturar la mitad del trafico que merecias.',
+        'Varias URLs sirven el mismo contenido sin canonical. El buscador reparte autoridad entre copias. Definí canonical y consolidá versiones.',
+      cmo: 'Tu propio contenido compite contra sí mismo. Ninguna versión gana fuerza, así que tu mejor página nunca llega a donde debería estar.',
+      cfo: 'Autoridad diluida es ranking más bajo sobre keywords que mueven plata. Trabajás el doble para capturar la mitad del tráfico que merecías.',
     },
   },
   'missing-structured-data': {
@@ -102,9 +102,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['structured-data', 'schema', 'no-schema', 'rich-results', 'json-ld'],
     phrases: {
       tecnico:
-        'La pagina no expone schema.org. Pierde elegibilidad para resultados enriquecidos. Agrega JSON-LD segun el tipo de contenido y valida.',
-      cmo: 'Tu competencia sale con estrellas, precios y FAQ en el buscador. Vos sales en gris. En la misma pantalla, el ojo va al que se ve mejor.',
-      cfo: 'Resultados enriquecidos suben el click sin subir el gasto en medios. Es mas trafico cualificado por el mismo presupuesto ya invertido en contenido.',
+        'La página no expone schema.org. Pierde elegibilidad para resultados enriquecidos. Agregá JSON-LD según el tipo de contenido y validá.',
+      cmo: 'Tu competencia sale con estrellas, precios y FAQ en el buscador. Vos salís en gris. En la misma pantalla, el ojo va al que se ve mejor.',
+      cfo: 'Resultados enriquecidos suben el click sin subir el gasto en medios. Es más tráfico cualificado por el mismo presupuesto ya invertido en contenido.',
     },
   },
   'unoptimized-images': {
@@ -112,9 +112,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['large-images', 'heavy-images', 'image-weight', 'unoptimized'],
     phrases: {
       tecnico:
-        'Las imagenes pesan de mas y no usan formatos modernos. Inflan la carga en movil. Convierte a WebP/AVIF, redimensiona y usa lazy load.',
-      cmo: 'En el celular y con datos moviles, la pagina se arrastra. La mayoria de tu audiencia esta ahi, y ahi es donde mas rapido te abandonan.',
-      cfo: 'Mas megas por visita es mas costo de servidor y CDN, y menos conversion movil. Optimizar baja gasto de infra y sube ingreso a la vez.',
+        'Las imágenes pesan de más y no usan formatos modernos. Inflan la carga en móvil. Convertí a WebP/AVIF, redimensioná y usá lazy load.',
+      cmo: 'En el celular y con datos móviles, la página se arrastra. La mayoría de tu audiencia está ahí, y ahí es donde más rápido te abandonan.',
+      cfo: 'Más megas por visita es más costo de servidor y CDN, y menos conversión móvil. Optimizar baja gasto de infra y sube ingreso a la vez.',
     },
   },
   'no-sitemap': {
@@ -122,9 +122,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['sitemap', 'missing-sitemap'],
     phrases: {
       tecnico:
-        'No hay sitemap declarado en robots ni en Search Console. El rastreo queda librado a los enlaces internos. Genera sitemap.xml y enviarlo.',
-      cmo: 'Hay paginas tuyas que el buscador todavia no encontro. Contenido que produjiste y nadie ve, porque el mapa para llegar no existe.',
-      cfo: 'Indexacion lenta es retorno tardio sobre el contenido ya pagado. La inversion en producir paginas tarda meses de mas en empezar a rendir.',
+        'No hay sitemap declarado en robots ni en Search Console. El rastreo queda librado a los enlaces internos. Generá sitemap.xml y envialo.',
+      cmo: 'Hay páginas tuyas que el buscador todavía no encontró. Contenido que produjiste y nadie ve, porque el mapa para llegar no existe.',
+      cfo: 'Indexación lenta es retorno tardío sobre el contenido ya pagado. La inversión en producir páginas tarda meses de más en empezar a rendir.',
     },
   },
   'thin-content': {
@@ -132,9 +132,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['thin', 'low-content', 'poor-content'],
     phrases: {
       tecnico:
-        'La pagina tiene poco contenido util para la intencion de busqueda. Compite floja. Amplia con informacion relevante y entidades del tema.',
-      cmo: 'Llega gente con una pregunta y no encuentra la respuesta. Se va a la competencia que si la dio, y de paso aprende a confiar en ella.',
-      cfo: 'Trafico que entra y se va sin convertir es presupuesto de captacion sin retorno. Llenar el vacio de contenido recupera ventas que ya tocaban la puerta.',
+        'La página tiene poco contenido útil para la intención de búsqueda. Compite floja. Ampliá con información relevante y entidades del tema.',
+      cmo: 'Llega gente con una pregunta y no encuentra la respuesta. Se va a la competencia que sí la dio, y de paso aprende a confiar en ella.',
+      cfo: 'Tráfico que entra y se va sin convertir es presupuesto de captación sin retorno. Llenar el vacío de contenido recupera ventas que ya tocaban la puerta.',
     },
   },
   'missing-canonical': {
@@ -142,9 +142,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['canonical', 'no-canonical'],
     phrases: {
       tecnico:
-        'Paginas con parametros o variantes no declaran canonical. El indice se ensucia. Apunta cada variante a su URL preferida.',
-      cmo: 'El buscador no sabe cual es tu pagina oficial, asi que muestra cualquiera. Pierdes el control de que cara de tu marca aparece primero.',
-      cfo: 'Senales repartidas son posiciones mas debiles en terminos que venden. Es cuota de mercado regalada por una etiqueta que cuesta minutos.',
+        'Páginas con parámetros o variantes no declaran canonical. El índice se ensucia. Apuntá cada variante a su URL preferida.',
+      cmo: 'El buscador no sabe cuál es tu página oficial, así que muestra cualquiera. Perdés el control de qué cara de tu marca aparece primero.',
+      cfo: 'Señales repartidas son posiciones más débiles en términos que venden. Es cuota de mercado regalada por una etiqueta que cuesta minutos.',
     },
   },
   'crawl-blocked': {
@@ -152,9 +152,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['robots', 'noindex', 'blocked', 'crawl-block', 'disallow'],
     phrases: {
       tecnico:
-        'Robots.txt o un meta noindex bloquea paginas que deberian indexarse. Revisa reglas y quita los bloqueos sobre contenido publico.',
-      cmo: 'Le dijiste a Google que no muestre tu propia pagina. Existe, esta lista, y nadie la ve porque la escondiste sin querer.',
-      cfo: 'Una pagina bloqueada es un canal de ventas apagado. El producto esta, la demanda esta, y la facturacion no entra por un archivo de texto.',
+        'Robots.txt o un meta noindex bloquea páginas que deberían indexarse. Revisá las reglas y quitá los bloqueos sobre contenido público.',
+      cmo: 'Le dijiste a Google que no muestre tu propia página. Existe, está lista, y nadie la ve porque la escondiste sin querer.',
+      cfo: 'Una página bloqueada es un canal de ventas apagado. El producto está, la demanda está, y la facturación no entra por un archivo de texto.',
     },
   },
   'mobile-unfriendly': {
@@ -162,9 +162,9 @@ export const RULES: Record<string, Rule> = {
     aliases: ['mobile', 'not-mobile-friendly', 'responsive', 'mobile-usability'],
     phrases: {
       tecnico:
-        'El layout no responde bien en pantallas chicas: viewport, tap targets o desbordes. Aplica diseno responsive y testea en dispositivos reales.',
-      cmo: 'La mayoria entra desde el celular y se encuentra con una pagina incomoda. La primera impresion de tu marca es "esto no fue hecho para mi".',
-      cfo: 'Google indexa con criterio mobile-first: si fallas ahi, caes en todo. Y el grueso de las ventas online pasa por el telefono que estas dejando afuera.',
+        'El layout no responde bien en pantallas chicas: viewport, tap targets o desbordes. Aplicá diseño responsive y testeá en dispositivos reales.',
+      cmo: 'La mayoría entra desde el celular y se encuentra con una página incómoda. La primera impresión de tu marca es "esto no fue hecho para mí".',
+      cfo: 'Google indexa con criterio mobile-first: si fallás ahí, caés en todo. Y el grueso de las ventas online pasa por el teléfono que estás dejando afuera.',
     },
   },
 };
@@ -190,11 +190,11 @@ function genericPhrase(lens: Lens, f: AuditFinding): string {
   const what = f.hallazgo || f.tipo;
   switch (lens) {
     case 'tecnico':
-      return `${what}. Revisa la causa tecnica y planifica la correccion segun prioridad.`;
+      return `${what}. Revisá la causa técnica y planificá la corrección según prioridad.`;
     case 'cmo':
-      return `${what}. Impacta como te ve y te encuentra tu audiencia: revisa el efecto en trafico y percepcion de marca.`;
+      return `${what}. Impacta cómo te ve y te encuentra tu audiencia: revisá el efecto en tráfico y percepción de marca.`;
     case 'cfo':
-      return `${what}. Todo lo que degrada el sitio toca el retorno: estima el costo de no resolverlo frente al de hacerlo.`;
+      return `${what}. Todo lo que degrada el sitio toca el retorno: estimá el costo de no resolverlo frente al de hacerlo.`;
   }
 }
 

@@ -4,8 +4,8 @@ export type Lens = 'tecnico' | 'cmo' | 'cfo';
 export const LENSES: Lens[] = ['tecnico', 'cmo', 'cfo'];
 
 export const LENS_META: Record<Lens, { label: string; tagline: string }> = {
-  tecnico: { label: 'Tecnico', tagline: 'Que esta roto y donde' },
-  cmo: { label: 'CMO', tagline: 'Marca, trafico y conversion' },
+  tecnico: { label: 'Técnico', tagline: 'Qué está roto y dónde' },
+  cmo: { label: 'CMO', tagline: 'Marca, tráfico y conversión' },
   cfo: { label: 'CFO', tagline: 'Plata, riesgo y retorno' },
 };
 
@@ -20,7 +20,7 @@ export const SEVERITY_ORDER: Record<Severity, number> = {
 };
 
 export const SEVERITY_LABEL: Record<Severity, string> = {
-  critica: 'Critico',
+  critica: 'Crítico',
   alta: 'Alto',
   media: 'Medio',
   baja: 'Bajo',

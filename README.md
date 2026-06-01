@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./public/nova-mark.svg" width="170" alt="Nova" />
+  <img src="./public/nova-mark-badge.svg" width="170" alt="Nova" />
 </p>
 
 <h1 align="center">tres-lenguas</h1>
