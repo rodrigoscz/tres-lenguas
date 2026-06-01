@@ -1,0 +1,21 @@
+# build output
+dist/
+.output/
+
+# dependencies
+node_modules/
+
+# astro
+.astro/
+
+# environment
+.env
+.env.production
+
+# macos
+.DS_Store
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*

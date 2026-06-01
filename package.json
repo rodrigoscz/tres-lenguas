@@ -1,0 +1,20 @@
+{
+  "name": "tres-lenguas",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Un audit tecnico de SEO/web, traducido a tres lentes: Tecnico, CMO y CFO.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "astro": "^5.2.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.7.3"
+  }
+}
