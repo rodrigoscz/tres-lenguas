@@ -1,6 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import { LENSES, LENS_META } from '../engine/types';
+
+// Astro rewrites its own bundled assets for `base`, but not paths written
+// literally in the markup, so these have to go through BASE_URL.
+const mark = `${import.meta.env.BASE_URL}nova-mark-badge.svg`;
 ---
 
 <Base
@@ -8,7 +12,7 @@ import { LENSES, LENS_META } from '../engine/types';
   description="Toma un audit técnico de SEO/web y lo traduce a tres lentes: Técnico, CMO y CFO. Los mismos hechos, tres idiomas."
 >
   <header class="masthead">
-    <img src="/nova-mark-badge.svg" width="120" height="120" alt="Nova mark" />
+    <img src={mark} width="120" height="120" alt="Nova mark" />
     <h1>tres-lenguas</h1>
     <p class="thesis">Un audit técnico. <strong>Tres lenguajes.</strong></p>
     <p class="thesis">Los mismos hechos. El que decide los entiende, o no.</p>
@@ -81,7 +85,7 @@ import { LENSES, LENS_META } from '../engine/types';
 
   <footer>
     <p class="suite">
-      <img src="/nova-mark-badge.svg" width="16" height="16" alt="" />
+      <img src={mark} width="16" height="16" alt="" />
       tres-lenguas · parte de la suite «todo es lenguaje» ·
       <a href="https://x.com/rodrigoscz_">@rodrigoscz_</a> ·
       <a href="https://github.com/rodrigoscz/tres-lenguas">repo</a>

@@ -7,6 +7,15 @@ interface Props {
   description: string;
 }
 const { title, description } = Astro.props;
+
+// BASE_URL carries the `base` from astro.config and always ends in a slash,
+// so hand written asset paths must go through it. Astro rewrites its own
+// bundled assets, but not the ones written literally in the markup.
+const base = import.meta.env.BASE_URL;
+const mark = `${base}nova-mark-badge.svg`;
+
+const canonical = new URL(base, Astro.site).href;
+const ogImage = new URL('/og.png', Astro.site).href;
 ---
 
 <!doctype html>
@@ -15,8 +24,23 @@ const { title, description } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <link rel="icon" type="image/svg+xml" href="/nova-mark-badge.svg" />
+    <link rel="icon" type="image/svg+xml" href={mark} />
+    <link rel="canonical" href={canonical} />
     <title>{title}</title>
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="todo es lenguaje" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@rodrigoscz_" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
     <script is:inline>
       (function () {
         try {
